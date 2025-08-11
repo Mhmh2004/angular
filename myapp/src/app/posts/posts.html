@@ -1,0 +1,13 @@
+  <div class="card-grid">
+  <div class="card"*ngFor="let post of displayPosts">
+  <div class="card-header" >
+    <h3>{{post.title}}</h3>
+  </div>
+   <img [src]="post.imgurl" class="card-img-top"/>
+  <div class="card-body">
+    <p> {{post.body}}</p>
+  </div>
+  <button class="btn btn-danger"
+  (click)="deletePost(post.id)"> delete this post</button>
+</div>
+</div>
